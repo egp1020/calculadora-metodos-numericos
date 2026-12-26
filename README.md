@@ -14,8 +14,8 @@ Una aplicación web interactiva construida con Streamlit para resolver problemas
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/egp1020/calculadora_metodos_numericos.git
-   cd calculadora_metodos_numericos
+   git clone https://github.com/egp1020/calculadora-metodos-numericos.git
+   cd calculadora-metodos-numericos
    ```
 
 2. Crea un entorno virtual:
